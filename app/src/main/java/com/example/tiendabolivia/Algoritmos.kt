@@ -154,7 +154,7 @@ object Algoritmos {
     //    Complejidad: O((V + E) log V) con cola de prioridad
     //    (V = ciudades, E = carreteras).
     // =========================================================
-    fun dijkstra(origen: Int, destino: Int): ResultadoDijkstra {
+    fun dijkstra(origen: Int, destino: Int, alFijar: ((Int, IntArray) -> Unit)? = null): ResultadoDijkstra {
         val n = ciudades.size
 
         // Lista de vecinos: para cada ciudad, (vecina, km)
@@ -188,6 +188,8 @@ object Algoritmos {
                     cola.add(Pair(nuevaDistancia, vecina))
                 }
             }
+            // La pantalla guarda una copia solo cuando se pide una animación.
+            alFijar?.invoke(ciudad, distancia.copyOf())
         }
 
         // Armar la ruta yendo hacia atrás desde el destino
