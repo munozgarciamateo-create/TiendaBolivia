@@ -9,7 +9,7 @@
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Buscar producto"
+        android:text="Productos"
         android:textSize="26sp"
         android:textStyle="bold" />
 
@@ -24,7 +24,8 @@
             android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:layout_weight="1"
-            android:hint="Ej: Leche"
+            android:hint="¿Qué estás buscando?"
+            android:imeOptions="actionSearch"
             android:inputType="text" />
 
         <Button
@@ -35,16 +36,17 @@
     </LinearLayout>
 
     <TextView
-        android:id="@+id/tvExplicacion"
+        android:id="@+id/tvResultado"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_marginTop="12dp"
-        android:layout_marginBottom="12dp"
-        android:minLines="3"
-        android:text="El catálogo está ordenado de la A a la Z. Escribe un producto y mira cómo la búsqueda binaria parte la lista por la mitad en cada paso."
-        android:textSize="15sp" />
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="8dp"
+        android:textSize="17sp"
+        android:textStyle="bold"
+        android:visibility="gone" />
 
     <ScrollView
+        android:id="@+id/scroll"
         android:layout_width="match_parent"
         android:layout_height="0dp"
         android:layout_weight="1">

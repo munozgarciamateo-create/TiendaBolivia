@@ -20,27 +20,27 @@
         android:layout_marginTop="8dp"
         android:layout_marginBottom="32dp"
         android:gravity="center"
-        android:text="Busca tu producto, revisa si el envío llega a tu ciudad y mira la ruta más corta"
+        android:text="Tu almacén en línea, con envíos a toda Bolivia"
         android:textSize="16sp" />
 
     <Button
         android:id="@+id/btnBuscar"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="1. Buscar producto (Búsqueda binaria)" />
+        android:text="Ver productos" />
 
     <Button
         android:id="@+id/btnConexion"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_marginTop="12dp"
-        android:text="2. ¿Llega el envío a mi ciudad? (Union-Find)" />
+        android:text="¿Llegamos a tu ciudad?" />
 
     <Button
         android:id="@+id/btnRuta"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_marginTop="12dp"
-        android:text="3. Ruta más corta del envío (Dijkstra)" />
+        android:text="Ruta de tu envío" />
 
 </LinearLayout>
