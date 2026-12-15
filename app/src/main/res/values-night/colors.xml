@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+    <color name="tienda_bg">#101326</color>
+    <color name="tienda_card">#1B213B</color>
+    <color name="tienda_text">#F5F7FF</color>
+    <color name="tienda_muted">#B9C4DF</color>
+    <color name="tienda_primary">#ACBFFF</color>
+    <color name="tienda_on_primary">#14215D</color>
+    <color name="tienda_border">#313956</color>
+    <color name="tienda_soft">#253363</color>
+    <color name="tienda_success">#164D44</color>
+    <color name="tienda_active">#654515</color>
+    <color name="tienda_inactive">#292F45</color>
+    <color name="tienda_error">#63303D</color>
+</resources>

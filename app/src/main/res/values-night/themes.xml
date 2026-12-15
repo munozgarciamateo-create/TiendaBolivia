@@ -1,7 +1,10 @@
-<resources xmlns:tools="http://schemas.android.com/tools">
-    <!-- Base application theme. -->
+<resources>
     <style name="Base.Theme.TiendaBolivia" parent="Theme.Material3.DayNight.NoActionBar">
-        <!-- Customize your dark theme here. -->
-        <!-- <item name="colorPrimary">@color/my_dark_primary</item> -->
+        <item name="colorPrimary">@color/tienda_primary</item>
+        <item name="colorOnPrimary">@color/tienda_on_primary</item>
+        <item name="colorSurface">@color/tienda_card</item>
+        <item name="colorOnSurface">@color/tienda_text</item>
+        <item name="android:windowBackground">@color/tienda_bg</item>
     </style>
+    <style name="Theme.TiendaBolivia" parent="Base.Theme.TiendaBolivia" />
 </resources>

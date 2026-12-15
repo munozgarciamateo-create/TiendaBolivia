@@ -1,0 +1,9 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:layout_marginBottom="8dp" android:background="@drawable/bg_card"
+    android:orientation="horizontal" android:gravity="center_vertical" android:padding="10dp"
+    android:foreground="?attr/selectableItemBackground" android:focusable="true">
+    <ImageView android:id="@+id/foto" android:layout_width="46dp" android:layout_height="46dp" android:importantForAccessibility="no"/>
+    <TextView android:id="@+id/nombre" android:tag="producto" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:layout_marginStart="12dp" android:textColor="@color/tienda_text" android:textStyle="bold" android:textSize="16sp"/>
+    <TextView android:id="@+id/precio" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="6dp" android:textColor="@color/tienda_text" android:textStyle="bold" android:textSize="15sp"/>
+</LinearLayout>
